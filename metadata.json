@@ -1,0 +1,8 @@
+{
+  "name": "MW Asia Shelf Sight Dev",
+  "description": "A retail store audit app that uses AI to analyze product shelf photos and calculate the share of shelf for each brand. Data is stored locally for historical analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
